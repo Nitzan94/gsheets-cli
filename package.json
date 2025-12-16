@@ -1,0 +1,36 @@
+{
+  "name": "gsheets-cli",
+  "version": "0.1.0",
+  "description": "Command-line interface for Google Sheets",
+  "main": "dist/cli.js",
+  "bin": {
+    "gsheets": "./bin/gsheets.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "google-sheets",
+    "spreadsheet",
+    "cli",
+    "google"
+  ],
+  "author": "Nitzan Barness",
+  "license": "MIT",
+  "dependencies": {
+    "google-auth-library": "^9.0.0",
+    "googleapis": "^140.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "bin"
+  ]
+}
